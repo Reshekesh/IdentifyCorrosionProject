@@ -1,0 +1,1 @@
+Total pixels: 179055\nDetected corrosion pixels: 117419\nPercent area: 65.5771%\n
